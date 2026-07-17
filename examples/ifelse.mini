@@ -1,0 +1,10 @@
+var x = 7;
+if (x > 10) {
+    print(1);
+} else {
+    if (x > 5) {
+        print(2);
+    } else {
+        print(3);
+    }
+}

@@ -1,0 +1,16 @@
+// Check primality of numbers 2..30
+var n = 2;
+while (n < 30) {
+    var isPrime = 1;
+    var d = 2;
+    while (d * d <= n) {
+        if (n % d == 0) {
+            isPrime = 0;
+        }
+        d = d + 1;
+    }
+    if (isPrime == 1) {
+        print(n);
+    }
+    n = n + 1;
+}
